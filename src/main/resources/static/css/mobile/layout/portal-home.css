@@ -1,0 +1,2475 @@
+@media (max-width: 768px) {
+    .sponsors-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        max-width: 500px;
+    }
+
+    .sponsor-card {
+        padding: 2.5rem 2rem;
+    }
+
+    .sponsor-logo {
+        height: 100px;
+    }
+
+    .sponsor-name {
+        font-size: 1.25rem;
+    }
+
+    /* Improved Mobile Grids - 2 Columns for better density */
+    .sponsors-grid,
+    .members-grid,
+    .partners-grid,
+    .featured-ads-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 columns side-by-side */
+        gap: 10px;
+        /* Tighter gap */
+    }
+
+    /* Specific adjustments for cards in mobile grid */
+    .sponsor-card,
+    .member-card,
+    .partner-card,
+    .ad-card {
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: 100%;
+        /* Uniform height */
+    }
+
+    .sponsor-logo img,
+    .partner-logo img {
+        max-height: 60px;
+        /* Smaller logos */
+        width: auto;
+        margin-bottom: 10px;
+    }
+
+    /* Ad Stats Grid - 2x2 Layout */
+    .ad-stats-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .ad-stat {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .ad-stat .stat-number {
+        font-size: 1.5rem;
+        /* Smaller numbers */
+    }
+
+    .ad-stat .stat-label {
+        font-size: 0.8rem;
+    }
+
+    /* Benefits Grid - 2x2 Layout */
+    .benefits-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .benefit-card {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .benefit-icon {
+        font-size: 1.5rem;
+        margin-bottom: 8px;
+    }
+
+    .benefit-card h4 {
+        font-size: 0.9rem;
+        margin-bottom: 5px;
+    }
+
+    .benefit-card p {
+        font-size: 0.75rem;
+        line-height: 1.3;
+    }
+
+    /* Section Headers - cleaner mobile look */
+    .section-header {
+        margin-bottom: 20px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .section-header h2 {
+        font-size: 1.5rem;
+    }
+
+    .section-subtitle {
+        font-size: 0.9rem;
+    }
+
+    /* Stakeholder Cards - Keep as 1 column or scrollable row if preferred, 
+       but 1 column is usually safer for complex cards. 
+       Let's make them compact 1 column. */
+    .stakeholder-cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    /* Success Stories - Scrollable horizontal list is often better for stories on mobile */
+    .stories-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 15px;
+        padding-bottom: 15px;
+        /* Space for scrollbar */
+    }
+
+    .story-card {
+        min-width: 280px;
+        /* Fixed width for scroll items */
+        scroll-snap-align: center;
+    }
+}
+
+/* ====================================
+   6. MEMBER CARDS - NORMAL SIZE
+   ==================================== */
+.members-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.8rem;
+}
+
+.member-card {
+    background: var(--portal-bg-card);
+    padding: 1.8rem;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: var(--portal-shadow-sm);
+    transition: all 0.3s ease;
+    border-top: 4px solid #22c55e;
+}
+
+.member-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(34, 197, 94, 0.12);
+}
+
+.member-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+    border: 4px solid #22c55e;
+    object-fit: cover;
+    box-shadow: 0 6px 20px rgba(34, 197, 94, 0.3);
+}
+
+.member-name {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 0.4rem;
+}
+
+.member-role {
+    color: #22c55e;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    font-size: 0.9rem;
+}
+
+.member-location {
+    color: #6b7280;
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+}
+
+.member-stats {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 1rem;
+    border-top: 2px solid #f3f4f6;
+}
+
+.member-stat strong {
+    display: block;
+    font-size: 1.4rem;
+    background: linear-gradient(135deg, #10b981, #059669);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 900;
+}
+
+.member-stat span {
+    font-size: 0.7rem;
+    color: #6b7280;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* Member Benefits */
+.member-benefits {
+    background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+    padding: 3rem;
+    border-radius: 20px;
+    margin-top: 3rem;
+    box-shadow: 0 10px 35px rgba(34, 197, 94, 0.1);
+}
+
+.member-benefits h3 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+    font-weight: 900;
+    color: #111827;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.benefit-card {
+    background: var(--portal-bg-card);
+    padding: 2rem;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: var(--portal-shadow-sm);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.benefit-card:hover {
+    transform: translateY(-8px);
+    border-color: #22c55e;
+    box-shadow: 0 12px 35px rgba(34, 197, 94, 0.12);
+}
+
+.benefit-icon {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 1.2rem;
+    filter: drop-shadow(0 4px 10px rgba(34, 197, 94, 0.3));
+}
+
+.benefit-card h4 {
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+    color: #111827;
+    font-weight: 800;
+}
+
+.benefit-card p {
+    color: #6b7280;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* ====================================
+   7. EVENTS - NORMAL SIZE
+   ==================================== */
+.event-tabs {
+    display: flex;
+    gap: 0.8rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.event-tab {
+    padding: 0.7rem 1.5rem;
+    background: var(--portal-bg-card);
+    border: 2px solid #e5e7eb;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    color: #111827;
+}
+
+.event-tab:hover {
+    border-color: #22c55e;
+    color: #22c55e;
+}
+
+.event-tab.active {
+    background: #22c55e;
+    color: white;
+    border-color: #22c55e;
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.8rem;
+}
+
+.event-card {
+    background: var(--portal-bg-card);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--portal-shadow-sm);
+    transition: all 0.3s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(34, 197, 94, 0.15);
+}
+
+.event-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.event-content {
+    padding: 1.3rem;
+}
+
+.event-date-badge {
+    display: inline-block;
+    background: #22c55e;
+    color: white;
+    padding: 0.4rem 0.9rem;
+    border-radius: 15px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+}
+
+.event-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 0.5rem;
+    line-height: 1.3;
+}
+
+.event-organizer {
+    color: #6b7280;
+    font-size: 0.8rem;
+    margin-bottom: 0.8rem;
+}
+
+.event-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-bottom: 1rem;
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+.event-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.event-price {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #22c55e;
+}
+
+.event-price.free {
+    color: #10b981;
+}
+
+/* ====================================
+   8. PARTNERS - NORMAL SIZE
+   ==================================== */
+.partners-categories {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.partner-category {
+    background: var(--portal-bg-card);
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: var(--portal-shadow-sm);
+}
+
+.partner-category h3 {
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.partners-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+.partner-card {
+    background: var(--portal-bg-card);
+    padding: 2rem;
+    border-radius: 12px;
+    border: 2px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.partner-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 35px rgba(5, 150, 105, 0.15);
+    border-color: var(--primary-color);
+}
+
+.partner-logo {
+    width: 120px;
+    height: 60px;
+    object-fit: contain;
+    transition: all 0.3s ease;
+}
+
+.partner-card:hover .partner-logo {
+    transform: scale(1.1);
+}
+
+.partner-name {
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+/* Partnership CTA */
+.partnership-cta {
+    background: linear-gradient(135deg, #f0fdf4 0%, #d1fae5 100%);
+    padding: 3rem;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 3rem;
+    flex-wrap: wrap;
+}
+
+.partnership-cta .cta-content h3 {
+    font-size: 1.8rem;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.partnership-cta .cta-content p {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+}
+
+.partnership-cta .btn-primary {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    box-shadow: 0 8px 25px rgba(16, 185, 129, 0.25);
+    white-space: nowrap;
+}
+
+.partnership-cta .btn-primary:hover {
+    box-shadow: 0 12px 35px rgba(16, 185, 129, 0.35);
+}
+
+/* ====================================
+   9. STAKEHOLDER CTA CARDS
+   ==================================== */
+.stakeholder-cta-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #111827;
+    font-weight: 900;
+}
+
+.stakeholder-cta-section>p {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #6b7280;
+    margin-bottom: 3rem;
+}
+
+.stakeholder-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.stakeholder-card {
+    background: var(--portal-bg-card);
+    padding: 2rem;
+    border-radius: 18px;
+    box-shadow: var(--portal-shadow-sm);
+    transition: all 0.3s ease;
+    border-top: 4px solid #22c55e;
+    text-align: center;
+}
+
+.stakeholder-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(34, 197, 94, 0.15);
+}
+
+.stakeholder-icon {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.stakeholder-card h3 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin-bottom: 0.8rem;
+    color: #111827;
+}
+
+.stakeholder-card p {
+    color: #6b7280;
+    margin-bottom: 1.2rem;
+    line-height: 1.6;
+}
+
+.stakeholder-card ul {
+    list-style: none;
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.stakeholder-card ul li {
+    padding: 0.5rem 0;
+    color: #4b5563;
+    font-size: 0.9rem;
+}
+
+.stakeholder-card ul li::before {
+    content: '✓ ';
+    color: #22c55e;
+    font-weight: bold;
+    margin-right: 0.5rem;
+}
+
+/* ====================================
+   10. SUCCESS STORIES
+   ==================================== */
+.success-stories-section h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: #111827;
+    font-weight: 900;
+}
+
+.success-stories-section .section-subtitle {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.stories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 2rem;
+}
+
+.story-card {
+    background: var(--portal-bg-card);
+    padding: 2rem;
+    border-radius: 18px;
+    box-shadow: var(--portal-shadow-sm);
+    transition: all 0.3s ease;
+}
+
+.story-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 35px rgba(34, 197, 94, 0.12);
+}
+
+.story-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #22c55e;
+    margin-bottom: 1rem;
+}
+
+.story-content {
+    font-style: italic;
+    color: #6b7280;
+    line-height: 1.6;
+    margin: 1rem 0;
+    font-size: 0.95rem;
+}
+
+.story-author {
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 0.3rem;
+}
+
+.story-title {
+    font-size: 0.85rem;
+    color: #22c55e;
+    margin-bottom: 1rem;
+}
+
+.impact-stats {
+    display: flex;
+    gap: 1.5rem;
+    padding-top: 1rem;
+    border-top: 2px solid #f3f4f6;
+}
+
+.impact-stat strong {
+    display: block;
+    font-size: 1.5rem;
+    color: #22c55e;
+    font-weight: 900;
+}
+
+.impact-stat span {
+    font-size: 0.75rem;
+    color: #6b7280;
+    text-transform: capitalize;
+}
+
+/* ====================================
+   11. CTA SECTIONS
+   ==================================== */
+.become-sponsor-cta,
+.partnership-cta,
+.event-organizer-cta {
+    color: white;
+    padding: 2.5rem;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 3rem;
+    box-shadow: 0 12px 35px rgba(34, 197, 94, 0.25);
+}
+
+.cta-content h3 {
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+    color: white;
+}
+
+.cta-content p {
+    opacity: 0.95;
+    font-size: 1rem;
+    color: white;
+}
+
+.become-sponsor-cta .btn-primary,
+.partnership-cta .btn-primary,
+.event-organizer-cta .btn-primary {
+    background: white;
+    color: #22c55e;
+    font-weight: 700;
+}
+
+.become-sponsor-cta .btn-primary:hover,
+.partnership-cta .btn-primary:hover,
+.event-organizer-cta .btn-primary:hover {
+    background: #f0fdf4;
+    transform: translateY(-3px);
+}
+
+/* ====================================
+   12. ADVERTISERS SECTION
+   ==================================== */
+.advertisers-showcase {
+    margin-bottom: 3rem;
+}
+
+.featured-ads-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.featured-ad-card {
+    background: var(--portal-bg-card);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--portal-shadow-sm);
+    transition: all 0.3s ease;
+}
+
+.featured-ad-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 35px rgba(34, 197, 94, 0.15);
+}
+
+.featured-ad-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.featured-ad-content {
+    padding: 1.5rem;
+}
+
+.featured-ad-content h3 {
+    font-size: 1.2rem;
+    color: #111827;
+    margin-bottom: 0.5rem;
+    font-weight: 800;
+}
+
+.featured-ad-content p {
+    color: #6b7280;
+    margin-bottom: 1rem;
+}
+
+.ad-statistics {
+    background: var(--portal-bg-card);
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: var(--portal-shadow-sm);
+}
+
+.ad-statistics h3 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+    color: #111827;
+    font-weight: 900;
+}
+
+.ad-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.ad-stat {
+    text-align: center;
+}
+
+.stat-number {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, #10b981, #059669);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.5rem;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #6b7280;
+    font-weight: 600;
+}
+
+/* ====================================
+   13. RESPONSIVE DESIGN
+   ==================================== */
+@media (max-width: 1024px) {
+    .slide-title {
+        font-size: 2rem;
+    }
+
+    .hero-quick-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .content-with-ad {
+        grid-template-columns: 1fr;
+    }
+
+    .ad-sidebar {
+        display: none;
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ad-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    #heroSlider {
+        height: 350px;
+    }
+
+    .slide-title {
+        font-size: 1.6rem;
+    }
+
+    .slide-description {
+        font-size: 0.95rem;
+    }
+
+    .hero-quick-stats {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 0 10px;
+    }
+
+    .hero-quick-stats .quick-stat-item {
+        flex: 1 1 calc(50% - 10px);
+        min-width: 140px;
+        padding: 15px 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero-quick-stats .quick-stat-item .stat-icon {
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .hero-quick-stats .quick-stat-item strong {
+        font-size: 0.9rem;
+    }
+
+    .hero-quick-stats .quick-stat-item span {
+        font-size: 0.75rem;
+    }
+
+    .hero-quick-stats .quick-stat-item .stat-action-btn {
+        width: 100%;
+        margin-top: auto;
+        padding: 0.625rem 1.25rem;
+        font-size: 0.85rem;
+    }
+
+    .slider-arrow {
+        width: 35px;
+        height: 35px;
+    }
+
+    .slider-arrow svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .slider-prev {
+        left: 0.75rem;
+    }
+
+    .slider-next {
+        right: 0.75rem;
+    }
+
+    .slider-dots {
+        bottom: 0.75rem;
+        padding: 0.4rem 0.6rem;
+    }
+
+    .slider-dot {
+        width: 6px;
+        height: 6px;
+    }
+
+    .slider-dot.active {
+        width: 20px;
+    }
+
+    /* Improved Mobile Grids - 2 Columns for better density */
+    .sponsors-grid,
+    .members-grid,
+    .partners-grid,
+    .featured-ads-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 columns side-by-side */
+        gap: 10px;
+        /* Tighter gap */
+    }
+
+    /* Specific adjustments for cards in mobile grid */
+    .sponsor-card,
+    .member-card,
+    .partner-card,
+    .ad-card {
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: 100%;
+        /* Uniform height */
+    }
+
+    .sponsor-logo img,
+    .partner-logo img {
+        max-height: 60px;
+        /* Smaller logos */
+        width: auto;
+        margin-bottom: 10px;
+    }
+
+    /* Ad Stats Grid - 2x2 Layout */
+    .ad-stats-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .ad-stat {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .ad-stat .stat-number {
+        font-size: 1.5rem;
+        /* Smaller numbers */
+    }
+
+    .ad-stat .stat-label {
+        font-size: 0.8rem;
+    }
+
+    /* Benefits Grid - 2x2 Layout */
+    .benefits-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .benefit-card {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .benefit-icon {
+        font-size: 1.5rem;
+        margin-bottom: 8px;
+    }
+
+    .benefit-card h4 {
+        font-size: 0.9rem;
+        margin-bottom: 5px;
+    }
+
+    .benefit-card p {
+        font-size: 0.75rem;
+        line-height: 1.3;
+    }
+
+    /* Section Headers - cleaner mobile look */
+    .section-header {
+        margin-bottom: 20px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .section-header h2 {
+        font-size: 1.5rem;
+    }
+
+    .section-subtitle {
+        font-size: 0.9rem;
+    }
+
+    /* Stakeholder Cards - Keep as 1 column or scrollable row if preferred, 
+       but 1 column is usually safer for complex cards. 
+       Let's make them compact 1 column. */
+    .stakeholder-cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    /* Success Stories - Scrollable horizontal list is often better for stories on mobile */
+    .stories-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 15px;
+        padding-bottom: 15px;
+        /* Space for scrollbar */
+    }
+
+    .story-card {
+        min-width: 280px;
+        /* Fixed width for scroll items */
+        scroll-snap-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    #heroSlider {
+        height: 250px;
+    }
+
+    .slide-content {
+        padding: 1rem;
+    }
+
+    .slide-title {
+        font-size: 1.2rem;
+    }
+
+    .slide-description {
+        font-size: 0.8rem;
+    }
+}
+
+/* ====================================
+   ADVERTISEMENT BANNER STYLES - PROFESSIONAL AD LOOK
+   ==================================== */
+
+/* Banner Ad Container */
+.ad-banner-link {
+    display: block;
+    text-decoration: none;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.ad-banner-link:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.ad-banner-content {
+    position: relative;
+    padding: 2rem 3rem;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 120px;
+}
+
+/* Sponsor Badge */
+.ad-sponsor-badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.ad-sponsor-badge img {
+    height: 25px;
+    width: auto;
+    object-fit: contain;
+}
+
+.ad-sponsor-badge span {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Main Content */
+.ad-main-content {
+    flex: 1;
+    padding-left: 10rem;
+}
+
+.ad-main-content h3 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    color: white;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.ad-main-content p {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    opacity: 0.95;
+    line-height: 1.5;
+}
+
+/* CTA Button */
+.ad-cta-btn {
+    background: white;
+    color: #059669;
+    padding: 0.75rem 2rem;
+    border-radius: 30px;
+    border: none;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.ad-cta-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    background: #f0fdf4;
+}
+
+/* Close Button */
+.ad-close-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.2rem;
+    color: white;
+}
+
+.ad-close-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: rotate(90deg);
+}
+
+/* ====================================
+   VERTICAL AD CARD
+   ==================================== */
+.ad-vertical-card {
+    background: var(--portal-bg-card);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--portal-shadow-sm);
+    transition: all 0.3s ease;
+}
+
+.ad-vertical-card:hover {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.ad-sponsor-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.ad-sponsor-header img {
+    height: 30px;
+    width: auto;
+    object-fit: contain;
+}
+
+.sponsored-tag {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    border: 1px solid #e2e8f0;
+}
+
+.ad-main-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.ad-content-box {
+    padding: 1.5rem;
+}
+
+.ad-content-box h4 {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #1e293b;
+    margin-bottom: 0.75rem;
+}
+
+.ad-content-box p {
+    color: #64748b;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 1.25rem;
+}
+
+.ad-cta-btn-vertical {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 0.875rem;
+    background: linear-gradient(135deg, #059669 0%, #047857 100%);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.ad-cta-btn-vertical:hover {
+    background: linear-gradient(135deg, #047857 0%, #065f46 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(5, 150, 105, 0.3);
+}
+
+/* ====================================
+   FEATURED ADVERTISER CARDS
+   ==================================== */
+.featured-ad-card {
+    background: var(--portal-bg-card);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--portal-shadow-sm);
+    transition: all 0.3s ease;
+}
+
+.featured-ad-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 35px rgba(5, 150, 105, 0.15);
+}
+
+.ad-sponsor-logo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+    background: #f8fafc;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.ad-sponsor-logo img {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+}
+
+.sponsored-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: white;
+    background: #059669;
+    padding: 0.4rem 0.9rem;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.ad-featured-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.ad-featured-content {
+    padding: 1.5rem;
+}
+
+.ad-featured-content h3 {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #1e293b;
+    margin-bottom: 0.75rem;
+}
+
+.ad-featured-content p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.ad-stats-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    padding: 0.75rem;
+    background: #f8fafc;
+    border-radius: 8px;
+}
+
+.ad-stats-row span {
+    font-size: 0.8rem;
+    color: #64748b;
+    font-weight: 600;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .ad-banner-content {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem 1.5rem;
+    }
+
+    .ad-main-content {
+        padding-left: 0;
+        padding-top: 3rem;
+    }
+
+    .ad-main-content h3 {
+        font-size: 1.3rem;
+    }
+
+    .ad-sponsor-badge {
+        position: static;
+        margin-bottom: 1rem;
+        justify-content: center;
+    }
+}
+
+/* ====================================
+   QUICK STATS - CLICKABLE WITH BUTTONS
+   ==================================== */
+
+.hero-quick-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    /* Reduced from 1.5rem */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Clickable Stat Link */
+.quick-stat-link {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.quick-stat-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+    transform: translateX(-50%);
+    transition: width 0.4s ease;
+}
+
+.quick-stat-link:hover::after {
+    width: 80%;
+}
+
+.quick-stat-item {
+    background: var(--portal-bg-card);
+    padding: 1.25rem 1rem;
+    /* Reduced padding */
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.quick-stat-link {
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.quick-stat-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+    transform: translateX(-50%);
+    transition: width 0.4s ease;
+}
+
+.quick-stat-link:hover::after {
+    width: 70%;
+}
+
+.quick-stat-item::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 12px;
+    padding: 2px;
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.quick-stat-link:hover .quick-stat-item {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(5, 150, 105, 0.15);
+}
+
+.quick-stat-link:hover .quick-stat-item::before {
+    opacity: 1;
+}
+
+/* Stat Icon */
+.quick-stat-item .stat-icon {
+    font-size: 2.2rem;
+    /* Reduced from 2.5rem */
+    margin-bottom: 0.75rem;
+    display: block;
+    transition: all 0.4s ease;
+}
+
+.quick-stat-link:hover .stat-icon {
+    transform: scale(1.15) rotate(5deg);
+}
+
+/* Stat Text */
+.quick-stat-item strong {
+    font-size: 1.2rem;
+    /* Reduced from 1.3rem */
+    font-weight: 800;
+    display: block;
+    background: linear-gradient(135deg, #10b981, #059669);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.4rem;
+    transition: all 0.3s ease;
+    color: var(--portal-primary);
+}
+
+.quick-stat-link:hover strong {
+    transform: scale(1.05);
+}
+
+.quick-stat-item span:not(.stat-icon):not(.stat-arrow) {
+    font-size: 0.8rem;
+    /* Reduced from 0.875rem */
+    color: var(--portal-text-secondary);
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.75rem;
+}
+
+/* Action Button */
+.stat-action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 1rem;
+    /* Smaller padding */
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.8rem;
+    /* Reduced from 0.85rem */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 12px rgba(5, 150, 105, 0.3);
+    opacity: 0;
+    transform: translateY(10px);
+    margin-top: 0.5rem;
+}
+
+.quick-stat-link:hover .stat-action-btn {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.stat-action-btn:hover {
+    background: linear-gradient(135deg, var(--primary-dark), #065f46);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 18px rgba(5, 150, 105, 0.4);
+}
+
+.stat-action-btn:active {
+    transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    #heroSlider {
+        height: 300px;
+    }
+
+    .hero-quick-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .slide-title {
+        font-size: 1.5rem;
+    }
+
+    .slide-description {
+        font-size: 0.95rem;
+    }
+
+    .hero-quick-stats {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 0 10px;
+    }
+
+    .hero-quick-stats .quick-stat-item {
+        flex: 1 1 calc(50% - 10px);
+        min-width: 140px;
+        padding: 15px 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero-quick-stats .quick-stat-item .stat-icon {
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .hero-quick-stats .quick-stat-item strong {
+        font-size: 0.9rem;
+    }
+
+    .hero-quick-stats .quick-stat-item span {
+        font-size: 0.75rem;
+    }
+
+    .hero-quick-stats .quick-stat-item .stat-action-btn {
+        width: 100%;
+        margin-top: auto;
+        padding: 0.625rem 1.25rem;
+        font-size: 0.85rem;
+    }
+
+    .slider-arrow {
+        width: 35px;
+        height: 35px;
+    }
+
+    .slider-arrow svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .slider-prev {
+        left: 0.75rem;
+    }
+
+    .slider-next {
+        right: 0.75rem;
+    }
+
+    .slider-dots {
+        bottom: 0.75rem;
+        padding: 0.4rem 0.6rem;
+    }
+
+    .slider-dot {
+        width: 6px;
+        height: 6px;
+    }
+
+    .slider-dot.active {
+        width: 20px;
+    }
+
+    /* Improved Mobile Grids - 2 Columns for better density */
+    .sponsors-grid,
+    .members-grid,
+    .partners-grid,
+    .featured-ads-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 columns side-by-side */
+        gap: 10px;
+        /* Tighter gap */
+    }
+
+    /* Specific adjustments for cards in mobile grid */
+    .sponsor-card,
+    .member-card,
+    .partner-card,
+    .ad-card {
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: 100%;
+        /* Uniform height */
+    }
+
+    .sponsor-logo img,
+    .partner-logo img {
+        max-height: 60px;
+        /* Smaller logos */
+        width: auto;
+        margin-bottom: 10px;
+    }
+
+    /* Ad Stats Grid - 2x2 Layout */
+    .ad-stats-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .ad-stat {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .ad-stat .stat-number {
+        font-size: 1.5rem;
+        /* Smaller numbers */
+    }
+
+    .ad-stat .stat-label {
+        font-size: 0.8rem;
+    }
+
+    /* Benefits Grid - 2x2 Layout */
+    .benefits-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .benefit-card {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .benefit-icon {
+        font-size: 1.5rem;
+        margin-bottom: 8px;
+    }
+
+    .benefit-card h4 {
+        font-size: 0.9rem;
+        margin-bottom: 5px;
+    }
+
+    .benefit-card p {
+        font-size: 0.75rem;
+        line-height: 1.3;
+    }
+
+    /* Section Headers - cleaner mobile look */
+    .section-header {
+        margin-bottom: 20px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .section-header h2 {
+        font-size: 1.5rem;
+    }
+
+    .section-subtitle {
+        font-size: 0.9rem;
+    }
+
+    /* Stakeholder Cards - Keep as 1 column or scrollable row if preferred, 
+       but 1 column is usually safer for complex cards. 
+       Let's make them compact 1 column. */
+    .stakeholder-cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    /* Success Stories - Scrollable horizontal list is often better for stories on mobile */
+    .stories-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 15px;
+        padding-bottom: 15px;
+        /* Space for scrollbar */
+    }
+
+    .story-card {
+        min-width: 280px;
+        /* Fixed width for scroll items */
+        scroll-snap-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    #heroSlider {
+        height: 250px;
+    }
+
+    .slide-content {
+        padding: 1rem;
+    }
+
+    .slide-title {
+        font-size: 1.2rem;
+    }
+
+    .slide-description {
+        font-size: 0.8rem;
+    }
+}
+
+/* ====================================
+   ADVERTISEMENT BANNER STYLES - PROFESSIONAL AD LOOK
+   ==================================== */
+
+/* Banner Ad Container */
+.ad-banner-link {
+    display: block;
+    text-decoration: none;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.ad-banner-link:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.ad-banner-content {
+    position: relative;
+    padding: 2rem 3rem;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 120px;
+}
+
+/* Sponsor Badge */
+.ad-sponsor-badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.ad-sponsor-badge img {
+    height: 25px;
+    width: auto;
+    object-fit: contain;
+}
+
+.ad-sponsor-badge span {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Main Content */
+.ad-main-content {
+    flex: 1;
+    padding-left: 10rem;
+}
+
+.ad-main-content h3 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    color: white;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.ad-main-content p {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    opacity: 0.95;
+    line-height: 1.5;
+}
+
+/* CTA Button */
+.ad-cta-btn {
+    background: white;
+    color: #059669;
+    padding: 0.75rem 2rem;
+    border-radius: 30px;
+    border: none;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.ad-cta-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    background: #f0fdf4;
+}
+
+/* Close Button */
+.ad-close-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.2rem;
+    color: white;
+}
+
+.ad-close-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: rotate(90deg);
+}
+
+/* ====================================
+   VERTICAL AD CARD
+   ==================================== */
+.ad-vertical-card {
+    background: var(--portal-bg-card);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--portal-shadow-sm);
+    transition: all 0.3s ease;
+}
+
+.ad-vertical-card:hover {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.ad-sponsor-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.ad-sponsor-header img {
+    height: 30px;
+    width: auto;
+    object-fit: contain;
+}
+
+.sponsored-tag {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    border: 1px solid #e2e8f0;
+}
+
+.ad-main-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.ad-content-box {
+    padding: 1.5rem;
+}
+
+.ad-content-box h4 {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #1e293b;
+    margin-bottom: 0.75rem;
+}
+
+.ad-content-box p {
+    color: #64748b;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 1.25rem;
+}
+
+.ad-cta-btn-vertical {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 0.875rem;
+    background: linear-gradient(135deg, #059669 0%, #047857 100%);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.ad-cta-btn-vertical:hover {
+    background: linear-gradient(135deg, #047857 0%, #065f46 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(5, 150, 105, 0.3);
+}
+
+/* ====================================
+   FEATURED ADVERTISER CARDS
+   ==================================== */
+.featured-ad-card {
+    background: var(--portal-bg-card);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--portal-shadow-sm);
+    transition: all 0.3s ease;
+}
+
+.featured-ad-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 35px rgba(5, 150, 105, 0.15);
+}
+
+.ad-sponsor-logo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+    background: #f8fafc;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.ad-sponsor-logo img {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+}
+
+.sponsored-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: white;
+    background: #059669;
+    padding: 0.4rem 0.9rem;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.ad-featured-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.ad-featured-content {
+    padding: 1.5rem;
+}
+
+.ad-featured-content h3 {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #1e293b;
+    margin-bottom: 0.75rem;
+}
+
+.ad-featured-content p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.ad-stats-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    padding: 0.75rem;
+    background: #f8fafc;
+    border-radius: 8px;
+}
+
+.ad-stats-row span {
+    font-size: 0.8rem;
+    color: #64748b;
+    font-weight: 600;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .ad-banner-content {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem 1.5rem;
+    }
+
+    .ad-main-content {
+        padding-left: 0;
+        padding-top: 3rem;
+    }
+
+    .ad-main-content h3 {
+        font-size: 1.3rem;
+    }
+
+    .ad-sponsor-badge {
+        position: static;
+        margin-bottom: 1rem;
+        justify-content: center;
+    }
+}
+
+/* ====================================
+   QUICK STATS - CLICKABLE WITH BUTTONS
+   ==================================== */
+
+.hero-quick-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    /* Reduced from 1.5rem */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Clickable Stat Link */
+.quick-stat-link {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.quick-stat-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+    transform: translateX(-50%);
+    transition: width 0.4s ease;
+}
+
+.quick-stat-link:hover::after {
+    width: 80%;
+}
+
+.quick-stat-item {
+    background: var(--portal-bg-card);
+    padding: 1.25rem 1rem;
+    /* Reduced padding */
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.quick-stat-link {
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.quick-stat-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+    transform: translateX(-50%);
+    transition: width 0.4s ease;
+}
+
+.quick-stat-link:hover::after {
+    width: 70%;
+}
+
+.quick-stat-item::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 12px;
+    padding: 2px;
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.quick-stat-link:hover .quick-stat-item {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(5, 150, 105, 0.15);
+}
+
+.quick-stat-link:hover .quick-stat-item::before {
+    opacity: 1;
+}
+
+/* Stat Icon */
+.quick-stat-item .stat-icon {
+    font-size: 2.2rem;
+    /* Reduced from 2.5rem */
+    margin-bottom: 0.75rem;
+    display: block;
+    transition: all 0.4s ease;
+}
+
+.quick-stat-link:hover .stat-icon {
+    transform: scale(1.15) rotate(5deg);
+}
+
+/* Stat Text */
+.quick-stat-item strong {
+    font-size: 1.2rem;
+    /* Reduced from 1.3rem */
+    font-weight: 800;
+    display: block;
+    background: linear-gradient(135deg, #10b981, #059669);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.4rem;
+    transition: all 0.3s ease;
+    color: var(--portal-primary);
+}
+
+.quick-stat-link:hover strong {
+    transform: scale(1.05);
+}
+
+.quick-stat-item span:not(.stat-icon):not(.stat-arrow) {
+    font-size: 0.8rem;
+    /* Reduced from 0.875rem */
+    color: var(--portal-text-secondary);
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.75rem;
+}
+
+/* Action Button */
+.stat-action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 1rem;
+    /* Smaller padding */
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.8rem;
+    /* Reduced from 0.85rem */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 12px rgba(5, 150, 105, 0.3);
+    opacity: 0;
+    transform: translateY(10px);
+    margin-top: 0.5rem;
+}
+
+.quick-stat-link:hover .stat-action-btn {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.stat-action-btn:hover {
+    background: linear-gradient(135deg, var(--primary-dark), #065f46);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 18px rgba(5, 150, 105, 0.4);
+}
+
+.stat-action-btn:active {
+    transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    #heroSlider {
+        height: 300px;
+    }
+
+    .hero-quick-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .slide-title {
+        font-size: 1.5rem;
+    }
+
+    .slide-description {
+        font-size: 0.95rem;
+    }
+
+    .hero-quick-stats {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 0 10px;
+    }
+
+    .hero-quick-stats .quick-stat-item {
+        flex: 1 1 calc(50% - 10px);
+        min-width: 140px;
+        padding: 15px 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero-quick-stats .quick-stat-item .stat-icon {
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .hero-quick-stats .quick-stat-item strong {
+        font-size: 0.9rem;
+    }
+
+    .hero-quick-stats .quick-stat-item span {
+        font-size: 0.75rem;
+    }
+
+    .hero-quick-stats .quick-stat-item .stat-action-btn {
+        width: 100%;
+        margin-top: auto;
+        padding: 0.625rem 1.25rem;
+        font-size: 0.85rem;
+    }
+
+    .slider-arrow {
+        width: 35px;
+        height: 35px;
+    }
+
+    .slider-arrow svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .slider-prev {
+        left: 0.75rem;
+    }
+
+    .slider-next {
+        right: 0.75rem;
+    }
+
+    .slider-dots {
+        bottom: 0.75rem;
+        padding: 0.4rem 0.6rem;
+    }
+
+    .slider-dot {
+        width: 6px;
+        height: 6px;
+    }
+
+    .slider-dot.active {
+        width: 20px;
+    }
+
+    /* Improved Mobile Grids - 2 Columns for better density */
+    .sponsors-grid,
+    .members-grid,
+    .partners-grid,
+    .featured-ads-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 columns side-by-side */
+        gap: 10px;
+        /* Tighter gap */
+    }
+
+    /* Specific adjustments for cards in mobile grid */
+    .sponsor-card,
+    .member-card,
+    .partner-card,
+    .ad-card {
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: 100%;
+        /* Uniform height */
+    }
+
+    .sponsor-logo img,
+    .partner-logo img {
+        max-height: 60px;
+        /* Smaller logos */
+        width: auto;
+        margin-bottom: 10px;
+    }
+
+    /* Ad Stats Grid - 2x2 Layout */
+    .ad-stats-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .ad-stat {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .ad-stat .stat-number {
+        font-size: 1.5rem;
+        /* Smaller numbers */
+    }
+
+    .ad-stat .stat-label {
+        font-size: 0.8rem;
+    }
+
+    /* Benefits Grid - 2x2 Layout */
+    .benefits-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .benefit-card {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .benefit-icon {
+        font-size: 1.5rem;
+        margin-bottom: 8px;
+    }
+
+    .benefit-card h4 {
+        font-size: 0.9rem;
+        margin-bottom: 5px;
+    }
+
+    .benefit-card p {
+        font-size: 0.75rem;
+        line-height: 1.3;
+    }
+
+    /* Section Headers - cleaner mobile look */
+    .section-header {
+        margin-bottom: 20px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .section-header h2 {
+        font-size: 1.5rem;
+    }
+
+    .section-subtitle {
+        font-size: 0.9rem;
+    }
+
+    /* Stakeholder Cards - Keep as 1 column or scrollable row if preferred, 
+       but 1 column is usually safer for complex cards. 
+       Let's make them compact 1 column. */
+    .stakeholder-cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    /* Success Stories - Scrollable horizontal list is often better for stories on mobile */
+    .stories-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 15px;
+        padding-bottom: 15px;
+        /* Space for scrollbar */
+    }
+
+    .story-card {
+        min-width: 280px;
+        /* Fixed width for scroll items */
+        scroll-snap-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    #heroSlider {
+        height: 250px;
+    }
+
+    .slide-content {
+        padding: 1rem;
+    }
+
+    .slide-title {
+        font-size: 1.2rem;
+    }
+
+    .slide-description {
+        font-size: 0.8rem;
+    }
+}

@@ -1,0 +1,329 @@
+/* Mobile Buyer Order History Styles */
+
+@media (max-width: 768px) {
+    .order-history-page {
+        padding: 1rem 0;
+    }
+
+    .page-header {
+        margin-bottom: 2rem;
+        padding: 1.5rem 0;
+    }
+
+    .page-header h1 {
+        font-size: 1.75rem;
+    }
+
+    .page-header p,
+    .page-header .muted {
+        font-size: 1rem;
+    }
+
+    /* Filters */
+    .filters-section {
+        padding: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .filter-group {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.75rem;
+    }
+
+    .filter-group select {
+        width: 100%;
+        min-width: unset;
+    }
+
+    /* Orders Container */
+    #ordersContainer {
+        gap: 1rem;
+    }
+
+    /* Order Details Modal */
+    .modal-container.modal-large {
+        max-width: 95%;
+        width: 95%;
+        margin: 1rem;
+    }
+
+    .modal-body {
+        padding: 1rem;
+    }
+
+    .order-details-header {
+        padding-bottom: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .order-details-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+
+    .order-number {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .order-number strong {
+        font-size: 1.125rem;
+    }
+
+    .order-date {
+        font-size: 0.875rem;
+    }
+
+    /* Modal Close Button */
+    .modal-close {
+        position: absolute;
+        top: 1.25rem;
+        right: 1.25rem;
+        background: none;
+        border: none;
+        font-size: 2rem;
+        color: var(--text-secondary);
+        cursor: pointer;
+        width: 36px;
+        height: 36px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        transition: all 0.2s ease;
+        z-index: 10;
+        line-height: 1;
+    }
+
+    .modal-close:hover,
+    .modal-close:active {
+        background: var(--background-hover, #f0f0f0);
+        color: var(--text-primary);
+    }
+
+    /* Info Cards */
+    .delivery-info-card,
+    .order-items-card,
+    .order-summary-card,
+    .order-notes-card {
+        padding: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .delivery-info-card h4,
+    .order-items-card h4,
+    .order-summary-card h4,
+    .order-notes-card h4 {
+        font-size: 1rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .delivery-info-card p {
+        font-size: 0.875rem;
+    }
+
+    /* Order Items Table */
+    .order-items-table {
+        font-size: 0.875rem;
+    }
+
+    .order-items-table th,
+    .order-items-table td {
+        padding: 0.75rem 0.5rem;
+    }
+
+    .order-items-table th {
+        font-size: 0.813rem;
+    }
+
+    /* Summary */
+    .summary-row {
+        padding: 0.625rem 0;
+        font-size: 0.938rem;
+    }
+
+    .summary-total {
+        font-size: 1.125rem;
+    }
+
+    /* Modal Footer */
+    .modal-footer {
+        padding: 1rem;
+    }
+
+    .modal-actions {
+        /* flex-direction: column; */
+        gap: 0.75rem;
+    }
+
+    .modal-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* No Orders */
+    .no-orders {
+        padding: 3rem 1.5rem;
+    }
+
+    .no-orders p {
+        font-size: 1rem;
+    }
+
+    .order-stats {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 1rem;
+        padding-top: 1rem;
+    }
+
+    .order-stats .stat {
+        flex: 1;
+        min-width: calc(33.333% - 0.75rem);
+    }
+
+    .order-stats .stat strong {
+        font-size: 1.5rem;
+    }
+
+    .order-stats .stat span {
+        font-size: 0.85rem;
+    }
+
+    .orders-list {
+        padding: 0 0.5rem;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+        gap: 0.75rem;
+    }
+
+    .form-actions button {
+        width: 100%;
+    }
+
+    /* Order details table mobile */
+    .modal-content table {
+        font-size: 0.9rem;
+    }
+
+    .modal-content th,
+    .modal-content td {
+        padding: 0.5rem 0.25rem !important;
+    }
+
+    .modal-content th {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .page-header .muted {
+        font-size: 0.9rem;
+    }
+
+    .order-filters {
+        padding: 0.75rem;
+    }
+
+    .order-stats {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .order-stats .stat {
+        min-width: 100%;
+        padding: 0.5rem;
+        background: #f9f9f9;
+        border-radius: 6px;
+    }
+
+    .order-stats .stat strong {
+        font-size: 1.75rem;
+    }
+
+    .modal-content {
+        padding: 1rem;
+    }
+
+    .modal-content h3 {
+        font-size: 1.1rem;
+        padding-right: 2rem;
+    }
+
+    .modal-content table {
+        font-size: 0.85rem;
+    }
+
+    .modal-content th,
+    .modal-content td {
+        padding: 0.4rem 0.15rem !important;
+    }
+
+    /* Stack table cells on very small screens if needed */
+    .modal-content .text-right {
+        text-align: left;
+    }
+
+    .page-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .page-header p {
+        font-size: 0.938rem;
+    }
+
+    .modal-container.modal-large {
+        max-width: 100%;
+        width: 100%;
+        margin: 0;
+        height: 100vh;
+        border-radius: 0;
+    }
+
+    .order-number strong {
+        font-size: 1rem;
+    }
+
+    .delivery-info-card,
+    .order-items-card,
+    .order-summary-card,
+    .order-notes-card {
+        padding: 0.875rem;
+        margin-bottom: 1rem;
+    }
+
+    .order-items-table {
+        font-size: 0.813rem;
+    }
+
+    .order-items-table th,
+    .order-items-table td {
+        padding: 0.625rem 0.375rem;
+    }
+
+    .summary-row {
+        font-size: 0.875rem;
+    }
+
+    .summary-total {
+        font-size: 1rem;
+    }
+
+    /* Modal Close Button - adjusted for small screens */
+    .modal-close {
+        top: 1rem;
+        right: 1rem;
+        font-size: 1.75rem;
+        width: 32px;
+        height: 32px;
+    }
+}

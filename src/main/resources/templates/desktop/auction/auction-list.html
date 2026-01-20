@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Live Auctions - Agricultural Marketplace">
+    <title>Live Auctions - Agricultural Marketplace</title>
+    <link rel="stylesheet" href="/css/desktop/main.css">
+    <link rel="stylesheet" href="/css/mobile/main.css">
+    <link rel="stylesheet" href="/css/desktop/auction/auction.css">
+    <link rel="stylesheet" href="/css/mobile/auction/auction.css">
+    <link rel="icon" type="image/x-icon" href="../../assets/favicon.ico">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div id="navbar"></div>
+    <section id="breadcrumb"></section>
+
+    <!-- Auctions Section -->
+    <section class="auctions-section">
+        <div class="container">
+            <!-- Auctions Header -->
+            <div class="auctions-header">
+                <div>
+                    <h1>🔴 Live Auctions</h1>
+                    <p>2 active auctions • Bid on premium agricultural products</p>
+                </div>
+                <a href="/auction-seller" class="btn btn-primary">+ Create Auction</a>
+            </div>
+
+            <div class="auctions-layout">
+                <!-- Sidebar Filters -->
+                <aside class="auctions-sidebar">
+                    <div class="filters-card">
+                        <div class="filters-header">
+                            <h3>🔍 Filters</h3>
+                            <button class="btn-text" id="clearFilters">Clear All</button>
+                        </div>
+
+                        <!-- Status Filter -->
+                        <div class="filter-group">
+                            <label class="filter-label">
+                                <span class="filter-icon">📊</span>
+                                Status
+                            </label>
+                            <select id="statusFilter" class="filter-select">
+                                <option value="all">All Auctions</option>
+                                <option value="active">Active</option>
+                                <option value="ending-soon">Ending Soon</option>
+                                <option value="ended">Ended</option>
+                            </select>
+                        </div>
+
+                        <!-- Category Filter -->
+                        <div class="filter-group">
+                            <label class="filter-label">
+                                <span class="filter-icon">📦</span>
+                                Category
+                            </label>
+                            <select id="categoryFilter" class="filter-select">
+                                <option value="all">All Categories</option>
+                                <option value="equipment">Equipment</option>
+                                <option value="produce">Produce</option>
+                                <option value="seeds">Seeds</option>
+                                <option value="livestock">Livestock</option>
+                            </select>
+                        </div>
+
+                        <!-- Sort Filter -->
+                        <div class="filter-group">
+                            <label class="filter-label">
+                                <span class="filter-icon">🔄</span>
+                                Sort By
+                            </label>
+                            <select id="sortFilter" class="filter-select">
+                                <option value="ending-soon">Ending Soon</option>
+                                <option value="price-high">Highest Price</option>
+                                <option value="price-low">Lowest Price</option>
+                                <option value="most-bids">Most Bids</option>
+                                <option value="newest">Newest First</option>
+                            </select>
+                        </div>
+
+                        <!-- Quick Stats -->
+                        <div class="quick-stats">
+                            <span>🔴 <strong>2</strong> Active Auctions</span>
+                            <span>⏰ <strong>1</strong> Ending in 24h</span>
+                            <span>🏆 <strong>27</strong> Total Bids</span>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Main Content -->
+                <div class="auctions-main">
+                    <!-- Auctions Grid -->
+                    <div class="auctions-grid" id="auctionsGrid">
+                        <!-- Auctions will be injected by JavaScript -->
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination" id="pagination">
+                        <!-- Pagination will be injected by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Toast Container -->
+    <div id="toast-container"></div>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+
+    <!-- Scripts -->
+    <script type="module" src="/js/pages/auction/AuctionListPage.js"></script>
+</body>
+
+</html>

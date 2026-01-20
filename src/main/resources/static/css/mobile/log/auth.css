@@ -1,0 +1,304 @@
+@media (max-width: 1024px) {
+    .auth-layout.two-column {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-benefits {
+        display: none;
+    }
+
+    .auth-card {
+        border-radius: 0;
+        min-height: 100vh;
+    }
+}
+
+@media (max-width: 768px) {
+    .auth-section {
+        padding: 0;
+        min-height: 100vh;
+    }
+
+    .auth-container {
+        padding: 0;
+    }
+
+    .auth-layout.single-column {
+        padding: 1rem;
+        min-height: 100vh;
+    }
+
+    .auth-layout.two-column {
+        min-height: 100vh;
+    }
+
+    .auth-card {
+        padding: 1.5rem;
+        max-height: none;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .auth-header {
+        margin-bottom: 1.5rem;
+    }
+
+    .auth-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .auth-header h2 {
+        font-size: 1.25rem;
+    }
+
+    .auth-header p {
+        font-size: 0.875rem;
+    }
+
+    .auth-logo {
+        font-size: 2.5rem;
+    }
+
+    .auth-form {
+        gap: 1rem;
+    }
+
+    .form-group {
+        margin-bottom: 0;
+    }
+
+    .form-group label {
+        font-size: 0.875rem;
+        margin-bottom: 0.375rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 0.75rem;
+        font-size: 1rem;
+        /* Prevent iOS zoom */
+        -webkit-appearance: none;
+    }
+
+    .form-input-wrapper {
+        width: 100%;
+    }
+
+    .password-toggle {
+        right: 0.75rem;
+        font-size: 1.25rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .form-options {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+
+    .remember-me {
+        font-size: 0.875rem;
+    }
+
+    .forgot-password {
+        font-size: 0.875rem;
+    }
+
+    .btn-primary {
+        padding: 0.875rem;
+        font-size: 1rem;
+    }
+
+    .auth-divider {
+        margin: 1.25rem 0;
+    }
+
+    .auth-divider span {
+        font-size: 0.875rem;
+        padding: 0 0.75rem;
+    }
+
+    .social-login {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+
+    .social-login-btn {
+        padding: 0.75rem;
+        font-size: 0.875rem;
+    }
+
+    .auth-footer {
+        margin-top: 1.25rem;
+        font-size: 0.875rem;
+    }
+
+    .demo-credentials {
+        padding: 1rem;
+        margin-top: 1.5rem;
+    }
+
+    .demo-credentials h4 {
+        font-size: 0.875rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .demo-credentials p {
+        font-size: 0.75rem;
+        margin-bottom: 0.375rem;
+    }
+
+    /* User Type Selection */
+    .user-type-selection {
+        gap: 0.75rem;
+    }
+
+    .user-type-option {
+        padding: 1rem;
+    }
+
+    .user-type-option .option-icon {
+        font-size: 2rem;
+    }
+
+    .user-type-option h3 {
+        font-size: 1rem;
+    }
+
+    .user-type-option p {
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 1rem;
+    }
+
+    .auth-logo {
+        font-size: 2rem;
+    }
+
+    .auth-header h1 {
+        font-size: 1.25rem;
+    }
+
+    .auth-header h2 {
+        font-size: 1.125rem;
+    }
+
+    .auth-header p {
+        font-size: 0.8rem;
+    }
+
+    .form-group label {
+        font-size: 0.8rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 0.65rem;
+        font-size: 1rem;
+    }
+
+    .btn-primary {
+        padding: 0.75rem;
+        font-size: 0.9rem;
+    }
+
+    .social-login-btn {
+        padding: 0.65rem;
+        font-size: 0.8rem;
+    }
+
+    .social-login-btn img {
+        width: 16px;
+        height: 16px;
+    }
+
+    .user-type-selection {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+
+    .user-type-option {
+        padding: 0.875rem;
+    }
+
+    .user-type-option .option-icon {
+        font-size: 1.75rem;
+    }
+
+    .user-type-option h3 {
+        font-size: 0.9rem;
+    }
+
+    .user-type-option p {
+        font-size: 0.7rem;
+    }
+
+    .demo-credentials {
+        padding: 0.75rem;
+    }
+
+    .demo-credentials h4 {
+        font-size: 0.8rem;
+    }
+
+    .demo-credentials p {
+        font-size: 0.7rem;
+    }
+
+    .stat-box {
+        padding: 0.75rem;
+    }
+
+    .stat-box strong {
+        font-size: 1.25rem;
+    }
+
+    .stat-box span {
+        font-size: 0.7rem;
+    }
+}
+
+/* Fix for very small screens */
+@media (max-width: 360px) {
+    .auth-card {
+        padding: 0.75rem;
+    }
+
+    .form-group input,
+    .form-group select {
+        padding: 0.6rem;
+        font-size: 0.95rem;
+    }
+
+    .btn-primary {
+        padding: 0.7rem;
+        font-size: 0.875rem;
+    }
+}
+
+/* Landscape mobile fix */
+@media (max-width: 768px) and (orientation: landscape) {
+    .auth-section {
+        min-height: auto;
+    }
+
+    .auth-card {
+        min-height: auto;
+        max-height: none;
+        overflow-y: auto;
+    }
+
+    .auth-layout.single-column {
+        padding: 1rem 2rem;
+    }
+}

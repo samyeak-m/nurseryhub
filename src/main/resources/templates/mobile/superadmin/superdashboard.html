@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Superadmin Dashboard</title>
+    <link rel="stylesheet" href="/css/mobile/superadmin/superadminmain.css">
+    <link rel="stylesheet" href="/css/mobile/superadmin/superdashboard.css">
+</head>
+
+<body>
+    <div class="header">
+        <h2>Superadmin Dashboard</h2>
+        <button id="logoutBtn">Logout</button>
+    </div>
+
+    <div class="content">
+        <p id="welcomeMsg">Loading...</p>
+        <!-- Add more dashboard content here, e.g., links to manage users, products, etc. -->
+        <ul>
+            <li><a href="#">Manage Users</a></li>
+            <li><a href="#">Manage Products</a></li>
+            <li><a href="#">View Reports</a></li>
+        </ul>
+    </div>
+
+    <script>
+        async function loadDashboard() {
+            try {
+                const res = await fetch('/api/superadmin/me', { credentials: 'include' });
+                if (!res.ok) {
+                    const errorData = await res.json().catch(() => ({ error: 'Authentication failed' }));
+                    alert(errorData.error || 'Authentication failed. Redirecting to login.');
+                    window.location.href = '/superlogin';
+                    return;
+                }
+                const data = await res.json();
+                document.getElementById('welcomeMsg').textContent = 'Welcome, ' + data.username + '!';
+            } catch (e) {
+                alert('Network error. Redirecting to login.');
+                window.location.href = '/superlogin';
+            }
+        }
+
+        async function logout() {
+            await fetch('/api/superadmin/logout', { method: 'POST', credentials: 'include' });
+            window.location.href = '/superlogin';
+        }
+
+        document.getElementById('logoutBtn').addEventListener('click', logout);
+        loadDashboard();
+    </script>
+</body>
+
+</html>

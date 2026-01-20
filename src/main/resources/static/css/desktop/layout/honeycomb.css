@@ -1,0 +1,107 @@
+.honeycomb {
+    position: relative;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.honeycomb .cell {
+    position: absolute;
+    width: 100px;
+    /* Reduced from 150px */
+    height: 84px;
+    /* Reduced from 126px */
+    /* 100 * (336/400) = 84 for proper SVG aspect ratio */
+    transition: all 0.3s ease;
+}
+
+.honeycomb .cell-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-image: url('/image/honeycombsvg.svg');
+    background-size: 100% 100%;
+    /* Stretch to fill exactly */
+    background-repeat: no-repeat;
+    background-position: center;
+    transform: rotate(90deg);
+    transition: all 0.3s ease;
+    overflow: visible;
+}
+
+.honeycomb .cell-inner .content {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    color: #1f2937;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 25px 20px;
+    /* Adjusted padding */
+    background-color: transparent;
+    transform: rotate(-90deg);
+    transition: all 0.3s ease;
+    text-align: center;
+    line-height: 1.2;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.honeycomb .cell-inner .content span {
+    position: relative;
+    z-index: 2;
+    display: block;
+    max-width: 100%;
+}
+
+/* Hover effect */
+.honeycomb .cell:hover .cell-inner {
+    transform: rotate(90deg) scale(1.08);
+    filter: brightness(0.9);
+    z-index: 100;
+}
+
+.honeycomb .cell:hover .content {
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* For cells with custom background images (like Floriculture) */
+.honeycomb .cell .content[style*="background-image"] {
+    /* Clip to fit inside hexagon - adjusted for rotated hexagon */
+    clip-path: polygon(30% 12%, 70% 12%, 88% 50%, 70% 88%, 30% 88%, 12% 50%);
+    background-size: cover !important;
+    background-position: center !important;
+    padding: 0;
+}
+
+.honeycomb .cell .content[style*="background-image"]::before {
+    content: '';
+    position: absolute;
+    top: 12%;
+    left: 12%;
+    right: 12%;
+    bottom: 12%;
+    background: rgba(0, 0, 0, 0);
+    z-index: 1;
+    transition: background 0.3s ease;
+}
+
+/* Apply black overlay on hover for image cells */
+.honeycomb .cell:hover .content[style*="background-image"]::before {
+    background: rgba(0, 0, 0, 0.26);
+    backdrop-filter: blur(0.5px);
+}
+
+.honeycomb .cell .content[style*="background-image"] span {
+    color: white;
+    padding: 4px 8px;
+    border-radius: 8px;
+    backdrop-filter: blur(8px);
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 2;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}

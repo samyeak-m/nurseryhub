@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Checkout - Agricultural Marketplace">
+    <title>Checkout - Agricultural Marketplace</title>
+    <link rel="stylesheet" href="/css/desktop/main.css">
+    <link rel="stylesheet" href="/css/desktop/shop/payment.css">
+    <link rel="stylesheet" href="/css/mobile/main.css" media="screen and (max-width: 768px)">
+    <link rel="stylesheet" href="/css/mobile/shop/payment.css" media="screen and (max-width: 768px)">
+    <link rel="icon" type="image/x-icon" href="../../assets/favicon.ico">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div id="navbar"></div>
+
+    <!-- Payment Section -->
+    <section class="payment-section">
+        <div class="container">
+            <div class="payment-header">
+                <h1>Checkout</h1>
+
+            </div>
+
+            <div class="payment-layout">
+                <!-- Left Side - Forms -->
+                <div class="payment-forms">
+                    <!-- Delivery Form -->
+                    <div id="deliveryForm">
+                        <!-- Delivery form will be injected by JavaScript -->
+                    </div>
+
+                    <!-- Payment Methods -->
+                    <div id="paymentMethods">
+                        <!-- Payment methods will be injected by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Right Side - Order Summary -->
+                <div id="orderSummary">
+                    <!-- Order summary will be injected by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Toast Container -->
+    <div id="toast-container"></div>
+
+    <!-- Modal Container -->
+    <div id="modal-container"></div>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+
+    <!-- Scripts -->
+    <script type="module" src="/js/pages/shop/PaymentPage.js"></script>
+</body>
+
+</html>

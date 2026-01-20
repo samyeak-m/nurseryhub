@@ -1,0 +1,707 @@
+/* Mobile Seller Dashboard Styles */
+/* This file contains mobile-specific overrides for screens under 800px */
+/* Desktop base styles are in: /css/desktop/seller/seller-dashboard.css */
+
+/* Container adjustments for mobile */
+.seller-dashboard.container {
+    padding: 16px 12px;
+    max-width: 100%;
+    min-height: calc(100vh - 150px);
+}
+
+/* Header adjustments */
+.dashboard-header {
+    gap: 16px;
+    margin-bottom: 20px;
+    padding: 16px;
+    border-radius: 16px;
+}
+
+.dashboard-header>div:first-child {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+}
+
+.dashboard-header-title {
+    min-width: 200px;
+}
+
+.dashboard-header h1 {
+    margin: 0 0 6px 0;
+    font-size: 24px;
+}
+
+.muted {
+    font-size: 13px;
+}
+
+/* User controls mobile layout */
+.user-controls {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.user-controls .user-info {
+    font-size: 13px;
+}
+
+.user-controls .btn-logout {
+    padding: 8px 14px;
+    font-size: 13px;
+}
+
+/* Dashboard actions */
+.dashboard-actions {
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Stats mobile layout */
+.stats {
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.stat {
+    padding: 12px 14px;
+    border-radius: 12px;
+    min-width: 90px;
+    flex: 1;
+}
+
+.stat strong {
+    font-size: 20px;
+}
+
+.stat span {
+    font-size: 11px;
+}
+
+/* Controls mobile adjustments */
+.controls {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.controls input[type="text"] {
+    flex: 1;
+    min-width: 120px;
+    font-size: 13px;
+    padding: 10px 14px;
+}
+
+.controls select {
+    width: 150px;
+    font-size: 13px;
+    padding: 10px 14px;
+}
+
+/* Buttons mobile sizing */
+.btn {
+    padding: 10px 18px;
+    font-size: 13px;
+}
+
+.btn-primary {
+    padding: 10px 18px;
+}
+
+.btn-sm {
+    padding: 6px 12px;
+    font-size: 11px;
+}
+
+.btn-danger {
+    padding: 6px 12px;
+    font-size: 11px;
+}
+
+/* Product grid mobile */
+.product-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+}
+
+.product-card {
+    max-width: none;
+}
+
+/* Table mobile - card-style layout */
+.table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 0 -16px;
+    padding: 0 16px;
+}
+
+.product-table,
+.category-table {
+    min-width: 0;
+    display: block;
+}
+
+.product-table thead,
+.category-table thead {
+    display: none;
+}
+
+.product-table tbody,
+.category-table tbody {
+    display: block;
+}
+
+.product-table tbody tr,
+.category-table tbody tr {
+    display: block;
+    margin-bottom: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 16px;
+    padding: 14px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.7) 100%);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(31, 38, 135, 0.08);
+}
+
+.product-table tbody td,
+.category-table tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 8px;
+    border: none;
+}
+
+.product-table tbody td::before,
+.category-table tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    margin-right: 12px;
+    color: #374151;
+}
+
+.product-table td.pt-image,
+.category-table td.pt-image {
+    flex: 0 0 auto;
+    margin-right: 12px;
+}
+
+.product-table td.pt-actions,
+.category-table td.pt-actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+}
+
+.product-table td.pt-actions::before,
+.category-table td.pt-actions::before {
+    display: none;
+}
+
+/* Modal mobile adjustments */
+.modal-content {
+    max-width: 95%;
+    width: 95%;
+    max-height: 85vh;
+    padding: 20px;
+    border-radius: 16px;
+}
+
+.modal-content h3 {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+/* Form mobile adjustments */
+.form {
+    gap: 14px;
+}
+
+.form-row {
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-row label {
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+    font-size: 14px;
+    padding: 10px 12px;
+}
+
+.form-actions {
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-actions .btn {
+    width: 100%;
+}
+
+/* Product card image mobile */
+.pc-img {
+    height: 180px;
+}
+
+/* Touch-friendly spacing */
+button,
+a.btn {
+    min-height: 44px;
+}
+
+/* Modal close button mobile */
+.modal-close {
+    width: 36px;
+    height: 36px;
+    font-size: 24px;
+}
+
+/* Optimized animations for mobile */
+.stat,
+.product-card,
+.btn {
+    transition: transform 0.2s ease;
+}
+
+/* Mobile Seller Dashboard Styles */
+/* This file contains mobile-specific overrides for screens under 800px */
+/* Desktop base styles are in: /css/desktop/seller/seller-dashboard.css */
+
+/* Container adjustments for mobile */
+.seller-dashboard.container {
+    padding: 16px 12px;
+    max-width: 100%;
+    min-height: calc(100vh - 150px);
+}
+
+/* Header adjustments */
+.dashboard-header {
+    gap: 16px;
+    margin-bottom: 20px;
+    padding: 16px;
+    border-radius: 16px;
+}
+
+.dashboard-header>div:first-child {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+}
+
+.dashboard-header-title {
+    min-width: 200px;
+}
+
+.dashboard-header h1 {
+    margin: 0 0 6px 0;
+    font-size: 24px;
+}
+
+.muted {
+    font-size: 13px;
+}
+
+/* User controls mobile layout */
+.user-controls {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.user-controls .user-info {
+    font-size: 13px;
+}
+
+.user-controls .btn-logout {
+    padding: 8px 14px;
+    font-size: 13px;
+}
+
+.profile .avatar {
+    width: 36px;
+    height: 36px;
+    font-size: 15px;
+}
+
+.profile .name .p-name {
+    font-size: 14px;
+}
+
+.profile .name .p-role {
+    font-size: 11px;
+}
+
+.profile .profile-dropdown {
+    top: 50px;
+    min-width: 160px;
+}
+
+.profile .profile-dropdown a {
+    padding: 10px 12px;
+    font-size: 13px;
+}
+
+/* Dashboard actions */
+.dashboard-actions {
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Stats mobile layout */
+.stats {
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.stat {
+    padding: 12px 14px;
+    border-radius: 12px;
+    min-width: 90px;
+    flex: 1;
+}
+
+.stat strong {
+    font-size: 20px;
+}
+
+.stat span {
+    font-size: 11px;
+}
+
+/* Controls mobile adjustments */
+.controls {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.controls input[type="text"] {
+    flex: 1;
+    min-width: 120px;
+    font-size: 13px;
+    padding: 10px 14px;
+}
+
+.controls select {
+    width: 150px;
+    font-size: 13px;
+    padding: 10px 14px;
+}
+
+/* Buttons mobile sizing */
+.btn {
+    padding: 10px 18px;
+    font-size: 13px;
+}
+
+.btn-primary {
+    padding: 10px 18px;
+}
+
+.btn-sm {
+    padding: 8px 14px;
+    font-size: 12px;
+}
+
+.btn-danger {
+    padding: 8px 14px;
+    font-size: 12px;
+}
+
+.btn-logout {
+    padding: 10px 16px;
+    font-size: 13px;
+}
+
+/* Product grid mobile */
+.product-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+}
+
+.product-card {
+    max-width: none;
+}
+
+/* Table mobile - card-style layout */
+.table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 0 -16px;
+    padding: 0 16px 12px;
+}
+
+.product-table,
+.category-table {
+    min-width: 0;
+    display: block;
+    font-size: 13px;
+}
+
+.product-table thead,
+.category-table thead {
+    display: none;
+}
+
+.product-table tbody,
+.category-table tbody {
+    display: block;
+}
+
+.product-table tbody tr,
+.category-table tbody tr {
+    display: block;
+    margin-bottom: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.product-table tbody td,
+.category-table tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 4px;
+    border: none;
+}
+
+.product-table tbody td::before,
+.category-table tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #6b7280;
+    font-size: 12px;
+    flex: 0 0 40%;
+}
+
+.product-table td.pt-image,
+.category-table td.pt-image {
+    justify-content: center;
+    padding: 8px 0;
+}
+
+.product-table td.pt-image::before,
+.category-table td.pt-image::before {
+    display: none;
+}
+
+.product-table td.pt-image img,
+.category-table td.pt-image img {
+    height: 80px;
+    width: 80px;
+}
+
+.product-table td.pt-name .pt-name-main {
+    font-size: 14px;
+    text-align: right;
+}
+
+.product-table td.pt-desc {
+    font-size: 12px;
+    text-align: right;
+}
+
+.product-table td.pt-actions,
+.category-table td.pt-actions {
+    flex-direction: column;
+    gap: 6px;
+    align-items: stretch;
+}
+
+.product-table td.pt-actions::before,
+.category-table td.pt-actions::before {
+    display: none;
+}
+
+.product-table td.pt-actions .btn,
+.category-table td.pt-actions .btn {
+    width: 100%;
+    margin: 0;
+}
+
+/* Pagination */
+.dashboard-footer {
+    margin-top: 20px;
+}
+
+.pagination {
+    gap: 6px;
+    padding: 6px;
+    border-radius: 12px;
+}
+
+.pagination .btn {
+    min-width: 36px;
+    padding: 8px 12px;
+}
+
+/* Modal mobile adjustments */
+.modal {
+    padding: 16px;
+}
+
+.modal-content {
+    max-width: 95%;
+    width: 95%;
+    max-height: 85vh;
+    padding: 24px 20px;
+    border-radius: 20px;
+}
+
+.modal-content h3 {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+/* Modal close button mobile */
+.modal-close {
+    width: 32px;
+    height: 32px;
+    top: 16px;
+    right: 16px;
+}
+
+.modal-close::before,
+.modal-close::after {
+    width: 16px;
+}
+
+/* Form mobile adjustments */
+.form {
+    gap: 14px;
+}
+
+.form-row {
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.form-row label {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+    font-size: 13px;
+    padding: 12px 14px;
+}
+
+.form-row-group {
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.form-actions {
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 16px;
+}
+
+.form-actions .btn {
+    flex: 1;
+    min-width: 100px;
+}
+
+/* Table in modal mobile */
+.modal-content .table {
+    font-size: 12px;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.modal-content .table thead {
+    display: none;
+}
+
+.modal-content .table tbody tr {
+    display: block;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.modal-content .table td {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 4px;
+    border: none;
+    font-size: 12px;
+}
+
+.modal-content .table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #6b7280;
+    font-size: 11px;
+    flex: 0 0 40%;
+}
+
+.modal-content .table td .btn {
+    padding: 6px 10px;
+    font-size: 11px;
+}
+
+#sdShopListWrap .form-actions {
+    border-top: none;
+    margin-top: 12px;
+    padding-top: 0;
+}
+
+/* Product card image mobile */
+.pc-img {
+    height: 180px;
+}
+
+/* Touch-friendly spacing */
+button,
+a.btn {
+    min-height: 44px;
+}
+
+/* Custom scrollbar for mobile */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+/* Toast mobile */
+.toast {
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-size: 13px;
+    max-width: 90%;
+}
+
+/* Empty state mobile */
+.empty-state {
+    padding: 40px 20px;
+    font-size: 14px;
+}
+
+/* Optimized animations for mobile */
+.stat,
+.product-card,
+.btn {
+    transition: transform 0.2s ease;
+}
+
+.stat:active,
+.product-card:active,
+.btn:active,
+.product-table tbody tr:active {
+    transform: scale(0.98);
+}

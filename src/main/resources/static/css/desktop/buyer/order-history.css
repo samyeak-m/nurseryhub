@@ -1,0 +1,345 @@
+.order-history-page {
+    padding: 2rem 0;
+    min-height: 60vh;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding: 2rem 0;
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.page-header p,
+.page-header .muted {
+    font-size: 1.125rem;
+    color: var(--text-secondary);
+}
+
+/* Filters Section */
+.filters-section {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: var(--background-secondary);
+    border-radius: var(--radius-lg);
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.filter-group label {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.filter-group select {
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    font-size: var(--font-size-base);
+    background: white;
+    cursor: pointer;
+    min-width: 200px;
+}
+
+.filter-group select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(45, 80, 22, 0.1);
+}
+
+/* Orders Container */
+#ordersContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* No Orders Message */
+.no-orders {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: var(--background-secondary);
+    border-radius: var(--radius-xl);
+}
+
+.no-orders p {
+    font-size: 1.125rem;
+    color: var(--text-secondary);
+}
+
+/* Order Details Modal */
+.modal.show .modal-container {
+    max-width: 800px;
+    width: 90%;
+}
+
+.order-details-header {
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid var(--border-color);
+    margin-bottom: 2rem;
+}
+
+/* Modal Close Button */
+.modal-close {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    background: none;
+    border: none;
+    font-size: 1.75rem;
+    color: var(--text-secondary);
+    cursor: pointer;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.2s ease;
+}
+
+.modal-close:hover {
+    background: var(--background-hover);
+    color: var(--text-primary);
+}
+
+.order-details-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.order-number {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.order-number strong {
+    font-size: 1.5rem;
+    color: var(--text-primary);
+}
+
+.order-date {
+    font-size: 0.938rem;
+    color: var(--text-secondary);
+}
+
+/* Info Cards */
+.delivery-info-card,
+.order-items-card,
+.order-summary-card,
+.order-notes-card {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: var(--background-secondary);
+    border-radius: var(--radius-lg);
+}
+
+.delivery-info-card h4,
+.order-items-card h4,
+.order-summary-card h4,
+.order-notes-card h4 {
+    font-size: 1.125rem;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.delivery-info-card p {
+    margin-bottom: 0.5rem;
+    color: var(--text-secondary);
+}
+
+/* Order Items Table */
+.order-items-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.order-items-table thead {
+    background: var(--primary-color);
+    color: white;
+}
+
+.order-items-table th,
+.order-items-table td {
+    padding: 1rem;
+    text-align: left;
+}
+
+.order-items-table th {
+    font-weight: 600;
+    font-size: 0.938rem;
+}
+
+.order-items-table tbody tr {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.order-items-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.order-items-table tbody tr:hover {
+    background: var(--background-tertiary);
+}
+
+.order-items-table .text-center {
+    text-align: center;
+}
+
+.order-items-table .text-right {
+    text-align: right;
+}
+
+/* Order Summary */
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.summary-row:last-child {
+    border-bottom: none;
+}
+
+.summary-total {
+    font-size: 1.25rem;
+    padding-top: 1rem;
+    margin-top: 0.5rem;
+    border-top: 2px solid var(--border-color);
+}
+
+/* Modal Actions */
+.modal-footer {
+    border-top: 1px solid var(--border-color);
+    padding: 1.5rem;
+    background: var(--background-tertiary);
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+.btn-danger {
+    background-color: var(--error);
+    color: white;
+    border-color: var(--error);
+}
+
+.btn-danger:hover {
+    background-color: #dc2626;
+    border-color: #dc2626;
+}
+
+.btn-warning {
+    background-color: var(--warning);
+    color: white;
+    border-color: var(--warning);
+}
+
+.btn-warning:hover {
+    background-color: #f59e0b;
+    border-color: #f59e0b;
+}
+
+.btn-secondary {
+    background-color: var(--text-secondary);
+    color: white;
+    border-color: var(--text-secondary);
+}
+
+.btn-secondary:hover {
+    background-color: var(--text-primary);
+    border-color: var(--text-primary);
+}
+
+/* Loading Spinner */
+.loading-spinner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 2rem;
+    font-size: 1.125rem;
+    color: var(--text-secondary);
+}
+
+.order-stats {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    padding-top: 1rem;
+    border-top: 1px solid #f0f0f0;
+}
+
+.order-stats .stat {
+    text-align: center;
+}
+
+.order-stats .stat strong {
+    display: block;
+    font-size: 2rem;
+    color: #2e7d32;
+    margin-bottom: 0.25rem;
+}
+
+.order-stats .stat span {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.orders-list {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+    margin-top: 1.5rem;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: 2rem;
+    }
+
+    .filter-controls {
+        flex-direction: column;
+    }
+
+    .order-stats {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .modal-content {
+        padding: 1rem;
+    }
+}

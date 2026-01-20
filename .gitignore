@@ -1,0 +1,95 @@
+### Java ###
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+### Maven ###
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+### Spring Boot ###
+HELP.md
+.springBeans
+spring-boot-*-docs/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+.idea_modules/
+
+### VS Code ###
+.vscode/
+.factorypath
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### macOS ###
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+### Windows ###
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+
+### Logs ###
+*.log
+logs/
+*.gz
+*.tmp
+
+### Database ###
+*.db
+*.sqlite
+*.sqlite3
+
+### Application Properties (sensitive data) ###
+# Uncomment if you don't want to share database credentials
+# application.properties
+# application.yml
+# application-*.properties
+
+### Build Artifacts ###
+build/
+dist/
+
+### Temporary Files ###
+*.swp
+*.swo
+*~
+.cache/
+src/main/resources/static/uploads/

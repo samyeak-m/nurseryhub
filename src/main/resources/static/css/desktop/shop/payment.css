@@ -1,0 +1,708 @@
+/* ====================================
+   PAYMENT/CHECKOUT PAGE STYLES - DESKTOP
+   ==================================== */
+
+.payment-section {
+    padding: 3rem 0 4rem;
+    min-height: calc(100vh - 200px);
+    background: linear-gradient(to bottom, var(--background-secondary) 0%, var(--background-primary) 50%);
+}
+
+.payment-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.payment-header h1 {
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+/* Payment Layout */
+.payment-layout {
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 2rem;
+    align-items: start;
+}
+
+/* Card Styles */
+.delivery-form-card,
+.payment-methods-card,
+.order-summary-card {
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-color);
+    transition: var(--transition);
+}
+
+.delivery-form-card:hover,
+.payment-methods-card:hover {
+    box-shadow: var(--shadow-lg);
+}
+
+.delivery-form-card h2,
+.payment-methods-card h2,
+.order-summary-card h2 {
+    margin: 0 0 1.5rem 0;
+    color: var(--text-primary);
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--border-color);
+}
+
+/* Form Styles */
+.payment-forms {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--text-primary);
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius);
+    font-size: 1rem;
+    color: var(--text-primary);
+    transition: var(--transition);
+    background: var(--background-primary);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+/* Payment Options */
+.payment-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.payment-option {
+    display: block;
+    position: relative;
+    cursor: pointer;
+}
+
+.payment-option input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+}
+
+.payment-option-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1.5rem 1rem;
+    background: var(--background-secondary);
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius);
+    transition: var(--transition);
+}
+
+.payment-option:hover .payment-option-content {
+    border-color: var(--primary-light);
+    background: var(--primary-bg);
+}
+
+.payment-option.selected .payment-option-content {
+    border-color: var(--primary-color);
+    background: var(--primary-bg);
+    box-shadow: 0 4px 12px rgba(5, 150, 105, 0.15);
+}
+
+.payment-icon {
+    font-size: 2rem;
+}
+
+.payment-label {
+    font-weight: 500;
+    color: var(--text-primary);
+    font-size: 0.9rem;
+}
+
+/* Payment Details */
+.payment-details {
+    background: var(--background-secondary);
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    margin-bottom: 1.5rem;
+}
+
+/* Online Payment - QR Code */
+.online-payment {
+    text-align: center;
+}
+
+.online-payment h4 {
+    margin: 0 0 0.5rem 0;
+    color: var(--text-primary);
+    font-size: 1.25rem;
+}
+
+.online-payment>p {
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.qr-code-container {
+    background: white;
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    border: 2px solid var(--border-color);
+    margin-bottom: 1.5rem;
+}
+
+.shop-qr-header {
+    text-align: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.shop-qr-header h5 {
+    margin: 0 0 0.5rem 0;
+    color: var(--primary-color);
+    font-size: 1.125rem;
+    font-weight: 600;
+}
+
+.shop-contact {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+.qr-code-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+    background: white;
+    border: 3px solid var(--primary-color);
+    border-radius: var(--radius);
+    margin-bottom: 1.5rem;
+}
+
+.qr-code-image img {
+    max-width: 280px;
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: var(--radius-sm);
+}
+
+.qr-instructions {
+    text-align: left;
+    background: var(--primary-bg);
+    padding: 1.25rem;
+    border-radius: var(--radius);
+    border-left: 4px solid var(--primary-color);
+}
+
+.qr-instructions p {
+    margin: 0 0 0.75rem 0;
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.qr-instructions ol {
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+.qr-instructions li {
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.payment-confirmation-note {
+    background: var(--warning-light);
+    padding: 1rem;
+    border-radius: var(--radius);
+    border-left: 4px solid var(--warning);
+    margin-top: 1rem;
+}
+
+.payment-confirmation-note p {
+    margin: 0;
+    color: var(--warning-dark);
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+/* Offline Payment */
+.offline-payment {
+    text-align: center;
+}
+
+.offline-info {
+    background: white;
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border-color);
+}
+
+.offline-info h4 {
+    margin: 0 0 0.75rem 0;
+    color: var(--text-primary);
+    font-size: 1.125rem;
+}
+
+.offline-info p {
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+}
+
+.offline-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.offline-info li {
+    color: var(--text-secondary);
+    margin-bottom: 0.75rem;
+    padding-left: 1.5rem;
+    position: relative;
+    font-size: 0.95rem;
+}
+
+.card-payment-form .form-group {
+    margin-bottom: 1rem;
+}
+
+.paypal-payment,
+.bank-payment,
+.cod-payment {
+    text-align: center;
+}
+
+.paypal-payment p,
+.bank-payment p,
+.cod-payment p {
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+}
+
+.paypal-button-placeholder {
+    margin-top: 1.5rem;
+}
+
+.btn-paypal {
+    background: #0070ba;
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: var(--radius);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    width: 100%;
+    font-size: 1rem;
+}
+
+.btn-paypal:hover {
+    background: #005a94;
+}
+
+.bank-info {
+    text-align: left;
+    background: white;
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border-color);
+    margin-top: 1rem;
+}
+
+.bank-info h4 {
+    margin: 0 0 1rem 0;
+    color: var(--text-primary);
+}
+
+.bank-info ol {
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+.bank-info li {
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+}
+
+.cod-info {
+    text-align: left;
+    background: white;
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border-color);
+    margin-top: 1rem;
+}
+
+.cod-info h4 {
+    margin: 0 0 0.5rem 0;
+    color: var(--text-primary);
+}
+
+.cod-info p {
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+.cod-info ul {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+}
+
+.cod-info li {
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+/* Terms Agreement */
+.terms-agreement {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: var(--background-secondary);
+    border-radius: var(--radius);
+}
+
+.terms-agreement label {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.terms-agreement input[type="checkbox"] {
+    margin-top: 0.25rem;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.terms-agreement a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.terms-agreement a:hover {
+    text-decoration: underline;
+}
+
+/* Secure Payment Notice */
+.secure-payment-notice {
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    margin-top: 1.5rem;
+    padding: 0.75rem;
+    background: var(--success-light);
+    border-radius: var(--radius);
+    color: var(--success);
+    font-weight: 500;
+}
+
+/* Order Summary */
+.order-summary-card {
+    position: sticky;
+    top: 2rem;
+}
+
+.order-items {
+    margin-bottom: 1.5rem;
+    max-height: 400px;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+}
+
+.order-items::-webkit-scrollbar {
+    width: 6px;
+}
+
+.order-items::-webkit-scrollbar-track {
+    background: var(--background-secondary);
+    border-radius: var(--radius-full);
+}
+
+.order-items::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: var(--radius-full);
+}
+
+.order-items::-webkit-scrollbar-thumb:hover {
+    background: var(--border-dark);
+}
+
+.order-item {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    background: var(--background-secondary);
+    border-radius: var(--radius);
+    margin-bottom: 1rem;
+}
+
+.order-item img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-color);
+}
+
+.order-item-details {
+    flex: 1;
+}
+
+.order-item-details h4 {
+    margin: 0 0 0.5rem 0;
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.item-quantity {
+    margin: 0;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.item-price {
+    margin: 0.5rem 0 0 0;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+/* Order Totals */
+.order-totals {
+    padding: 1.5rem 0;
+    border-top: 2px solid var(--border-color);
+    border-bottom: 2px solid var(--border-color);
+    margin-bottom: 1.5rem;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.total-row:last-child {
+    margin-bottom: 0;
+}
+
+.total-final {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px dashed var(--border-color);
+    font-size: 1.25rem;
+    color: var(--text-primary);
+}
+
+.total-final strong {
+    font-weight: 700;
+}
+
+/* Shipping Badge/Notice */
+.free-shipping-badge {
+    background: linear-gradient(135deg, var(--success-light) 0%, var(--success) 100%);
+    color: white;
+    padding: 1rem;
+    border-radius: var(--radius);
+    text-align: center;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.shipping-notice {
+    background: var(--warning-light);
+    color: var(--warning-dark);
+    padding: 1rem;
+    border-radius: var(--radius);
+    text-align: center;
+    font-weight: 500;
+    font-size: 0.875rem;
+}
+
+/* Button Styles */
+.btn-block {
+    width: 100%;
+}
+
+.btn-large {
+    padding: 1.125rem 2rem;
+    font-size: 1.125rem;
+    font-weight: 600;
+}
+
+/* Order Success Modal Content */
+.order-success-content {
+    text-align: center;
+    padding: 2rem;
+}
+
+.success-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: var(--success-light);
+    color: var(--success);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    margin: 0 auto 1.5rem;
+}
+
+.order-success-content h3 {
+    margin: 0 0 1rem 0;
+    color: var(--text-primary);
+    font-size: 1.75rem;
+}
+
+.order-success-content p {
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+}
+
+.order-details {
+    background: var(--background-secondary);
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    margin: 1.5rem 0;
+}
+
+.order-details p {
+    margin: 0.5rem 0;
+    color: var(--text-primary);
+}
+
+.success-message {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .payment-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .order-summary-card {
+        position: static;
+    }
+
+    .payment-options {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .payment-section {
+        padding: 2rem 0 3rem;
+    }
+
+    .payment-header h1 {
+        font-size: 2rem;
+    }
+
+    .checkout-steps {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .checkout-steps .step {
+        width: 100%;
+        text-align: center;
+    }
+
+    .delivery-form-card,
+    .payment-methods-card,
+    .order-summary-card {
+        padding: 1.5rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .payment-options {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .payment-header h1 {
+        font-size: 1.75rem;
+    }
+
+    .delivery-form-card,
+    .payment-methods-card,
+    .order-summary-card {
+        padding: 1.25rem;
+        border-radius: var(--radius);
+    }
+
+    .order-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .order-item img {
+        width: 100%;
+        height: 150px;
+    }
+}

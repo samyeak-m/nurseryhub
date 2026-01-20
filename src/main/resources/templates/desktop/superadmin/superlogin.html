@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Superadmin Login</title>
+    <link rel="stylesheet" href="/css/desktop/superadmin/superadminmain.css" media="screen and (min-width: 769px)">
+    <link rel="stylesheet" href="/css/desktop/superadmin/superlogin.css" media="screen and (min-width: 769px)">
+    <link rel="stylesheet" href="/css/mobile/superadmin/superadminmain.css" media="screen and (max-width: 768px)">
+    <link rel="stylesheet" href="/css/mobile/superadmin/superlogin.css" media="screen and (max-width: 768px)">
+</head>
+
+<body>
+    <div class="card">
+        <div id="loginView">
+            <h3>Superadmin Login</h3>
+            <input id="identifier" type="text" placeholder="Username or Email" />
+            <input id="password" type="password" placeholder="Password" />
+            <button id="loginBtn">Login</button>
+            <div id="loginError" class="error"></div>
+        </div>
+
+        <div id="dashboard" class="dashboard">
+            <h3>Dashboard</h3>
+            <p id="welcomeMsg"></p>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </div>
+
+    <script src="/js/superadmin/superlogin.js"></script>
+</body>
+
+</html>
